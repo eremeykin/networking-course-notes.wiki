@@ -191,5 +191,8 @@
     conf t
     ip routing
     ```
+1. Set up VLAN access/trunk ports, assign vlans
+
+
 Finally:
 1. Configure username/password

@@ -28,7 +28,7 @@
     no shut 
     end
     ```
-    Core switches:
+    Core 1:
     ```
     configure terminal 
     int range g1/0/1 - 24
@@ -43,6 +43,24 @@
     no shut
     end
     ```
+    Core 2:
+    ```
+    configure terminal 
+    int range g1/0/1 - 24
+    shut
+    end
+    configure terminal 
+    int range g1/1/1 - 4
+    shut
+    end
+    conf t
+    int range g1/0/1, g1/0/2, g1/0/3, g1/0/22, g1/0/23, g1/0/24
+    no shut
+    end
+    ```
+
+
+
 1. Create VLANs
 1. Configure IP addresses
 1. Configure inter-VLAN routing

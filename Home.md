@@ -99,6 +99,12 @@
     default gateway: 10.1.30.254 (should be dynamic in case core switch 1 goes down)
     ```
     
+    Server
+    ```
+    IP address: 10.1.100.100 255.255.255.0
+    default gateway: 10.1.100.254 (should be dynamic in case core switch 1 goes down)
+    ```
+        
     Access1
     ```
     configure terminal
@@ -192,7 +198,26 @@
     ip routing
     ```
 1. Set up VLAN access/trunk ports, assign vlans
+    
+    `show interfaces trunk` - for debug
 
+    
+    Access1 .. 3
+    ```
+    conf t
+    int g1/0/1
+    switchport mode access
+    switchport access vlan 10
+    end
+    conf t
+    int g1/0/23
+    switchport mode trunk   
+    end
+    conf t
+    int g1/0/24
+    switchport mode trunk
+    end
+    ```
 
 Finally:
 1. Configure username/password

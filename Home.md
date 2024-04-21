@@ -59,9 +59,26 @@
     end
     ```
 
-
-
 1. Create VLANs
+    `show vlan brief`  - for debug
+
+    Core switches: 
+
+    ```
+    conf t
+    vlan 10
+    end
+    conf t
+    vlan 20
+    end
+    conf t
+    vlan 30
+    end
+    conf t
+    vlan 100
+    end
+    ```
+
 1. Configure IP addresses
 1. Configure inter-VLAN routing
 

@@ -178,8 +178,18 @@
     end
     ```
 
-
 1. Configure inter-VLAN routing
+    
+    Core1
+    ```
+    conf t
+    ip routing
+    ```
 
+    Core2
+    ```
+    conf t
+    ip routing
+    ```
 Finally:
 1. Configure username/password

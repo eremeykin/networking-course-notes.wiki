@@ -28,7 +28,7 @@
     no shut 
     end
     ```
-    Core 1:
+    Core1:
     ```
     configure terminal 
     int range g1/0/1 - 24
@@ -43,7 +43,7 @@
     no shut
     end
     ```
-    Core 2:
+    Core2:
     ```
     configure terminal 
     int range g1/0/1 - 24
@@ -80,8 +80,106 @@
     ```
 
 1. Configure IP addresses
-1. Configure inter-VLAN routing
+    
+    PC1
+    ```
+    IP address: 10.1.10.10 255.255.255.0
+    default gateway: 10.1.10.254 (should be dynamic in case core switch 1 goes down)
+    ```
 
+    PC2
+    ```
+    IP address: 10.1.20.20 255.255.255.0
+    default gateway: 10.1.20.254 (should be dynamic in case core switch 1 goes down)
+    ```
+
+    PC3
+    ```
+    IP address: 10.1.30.30 255.255.255.0
+    default gateway: 10.1.30.254 (should be dynamic in case core switch 1 goes down)
+    ```
+    
+    Access1
+    ```
+    configure terminal
+    int vlan 1
+    ip address 10.1.1.1 255.255.255.0
+    no shut
+    end
+    ```
+    
+    Access2
+    ```
+    configure terminal
+    int vlan 1
+    ip address 10.1.1.2 255.255.255.0
+    no shut
+    end
+    ```
+    
+    Access3
+    ```
+    configure terminal
+    int vlan 1
+    ip address 10.1.1.3 255.255.255.0
+    no shut
+    end
+    ```
+    Core1
+    ```
+    configure terminal
+    int vlan 1
+    ip address 10.1.1.254 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 10
+    ip address 10.1.10.254 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 20
+    ip address 10.1.20.254 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 30
+    ip address 10.1.30.254 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 100
+    ip address 10.1.100.254 255.255.255.0
+    no shut
+    end
+    ```
+
+    Core2
+    ```
+    configure terminal
+    int vlan 1
+    ip address 10.1.1.253 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 10
+    ip address 10.1.10.253 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 20
+    ip address 10.1.20.253 255.255.255.0
+    no shut
+    end
+    configure terminal
+    int vlan 30
+    ip address 10.1.30.253 255.255.255.0
+    no shut
+    end
+    ```
+
+
+1. Configure inter-VLAN routing
 
 Finally:
 1. Configure username/password

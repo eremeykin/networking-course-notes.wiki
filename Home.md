@@ -219,5 +219,22 @@
     end
     ```
 
+    Core1
+    ``` 
+    conf t
+    int g1/0/20
+    switchport mode access
+    switchport access vlan 100
+    end
+    int range g1/0/1, g1/0/2, g1/0/3, g1/0/23, g1/0/24
+    switchport mode trunk
+    ```
+    Core2
+    ```
+    conf t
+    int range g1/0/1, g1/0/2, g1/0/3, g1/0/23, g1/0/24
+    switchport mode trunk
+    ```
+
 Finally:
 1. Configure username/password

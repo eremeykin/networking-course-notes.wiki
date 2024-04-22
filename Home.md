@@ -244,3 +244,11 @@
     ```
 Finally:
 1. Configure username/password
+    ```
+    enable
+    conf t
+    enable pass cisco
+    line vty 0 4
+    login
+    password cisco
+    ```

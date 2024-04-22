@@ -240,6 +240,10 @@
     int range g1/0/1, g1/0/2, g1/0/3, g1/0/23, g1/0/24
     switchport trunk encapsulation dot1q
     switchport mode trunk
+    conf t 
+    int g1/0/22
+    switchport mode access
+    switchport access vlan 1
     ```
 1. Router
     ```

@@ -61,10 +61,14 @@
 
 1. Create VLANs
     `show vlan brief`  - for debug
+    `show vtp status` 
 
     Core switches: 
 
     ```
+    conf t 
+    vtp mode transparent
+    vtp domain ccna
     conf t
     vlan 10
     end

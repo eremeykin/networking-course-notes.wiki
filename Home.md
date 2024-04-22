@@ -231,12 +231,14 @@
     switchport access vlan 100
     end
     int range g1/0/1, g1/0/2, g1/0/3, g1/0/23, g1/0/24
+    switchport trunk encapsulation dot1q
     switchport mode trunk
     ```
     Core2
     ```
     conf t
     int range g1/0/1, g1/0/2, g1/0/3, g1/0/23, g1/0/24
+    switchport trunk encapsulation dot1q
     switchport mode trunk
     ```
 1. Router

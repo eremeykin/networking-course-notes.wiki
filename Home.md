@@ -235,6 +235,12 @@
     int range g1/0/1, g1/0/2, g1/0/3, g1/0/23, g1/0/24
     switchport mode trunk
     ```
-
+1. Router
+    ```
+    conf t 
+    int range g0/0/0 - 1 
+    no shut
+    end
+    ```
 Finally:
 1. Configure username/password

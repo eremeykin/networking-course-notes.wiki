@@ -252,6 +252,24 @@
     no shut
     end
     ```
+1. Optimizer spanning tree
+
+    make switch a root in vlan 1
+
+    Core1
+    ```
+    spanning-tree vlan 1 priority 0
+    spanning-tree vlan 10 priority 0
+    spanning-tree vlan 30 priority 0
+    ```
+
+    Core2
+    ```
+    spanning-tree vlan 1 priority 4096
+    spanning-tree vlan 10 priority 4096
+    spanning-tree vlan 30 priority 4096
+    ```
+
 Finally:
 1. Configure username/password
     ```

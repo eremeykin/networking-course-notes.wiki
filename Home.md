@@ -271,7 +271,7 @@
 
     Core1, Core2
 
-    `show etherchannel summary` - for debug
+    `show etherchannel summary`, `show etherchannel port-channel` - for debug
 
     (should be done on the Port Channel logical interface)
     ```

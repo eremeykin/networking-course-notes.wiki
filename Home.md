@@ -258,16 +258,14 @@
 
     Core1
     ```
-    spanning-tree vlan 1 priority 0
-    spanning-tree vlan 10 priority 0
-    spanning-tree vlan 30 priority 0
+    spanning-tree vlan 1,10,30 priority 0
+    spanning-tree vlan 20,100 priority 4096
     ```
 
     Core2
     ```
-    spanning-tree vlan 1 priority 4096
-    spanning-tree vlan 10 priority 4096
-    spanning-tree vlan 30 priority 4096
+    spanning-tree vlan 1,10,30 priority 4096
+    spanning-tree vlan 20,100 priority 0
     ```
 
 Finally:

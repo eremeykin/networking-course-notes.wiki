@@ -267,6 +267,22 @@
     spanning-tree vlan 1,10,30 priority 4096
     spanning-tree vlan 20,100 priority 0
     ```
+1. Ether channel (L2 Etherchannel)
+
+    Core1, Core2
+
+    `show etherchannel summary` - for debug
+
+    (should be done on the Port Channel logical interface)
+    ```
+    conf t
+    int range g1/0/23 - 24
+    shut
+    switchport mode trunk
+    channel-group 1 mode active
+    no shut
+    ```
+
 
 Finally:
 1. Configure username/password

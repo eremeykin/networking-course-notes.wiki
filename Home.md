@@ -282,7 +282,21 @@
     channel-group 1 mode active
     no shut
     ```
+   
+    (quicker converge of rspt)
 
+    ```
+    conf t
+    int range g1/0/23 - 24
+    spanning-tree link-type point-to-point
+    int port-channel 1
+    spanning-tree link-type point-to-point
+    switchport mode trunk 
+    ```
+
+    `show spanning-tree vlan 1` - for debug
+
+    `show interfaces port-channel 1 status` - also for debug
 
 Finally:
 1. Configure username/password
